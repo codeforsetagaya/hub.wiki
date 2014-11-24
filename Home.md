@@ -1,1 +1,7 @@
-Welcome to the hub wiki!
+## Wikiコンテンツ
+- [世田谷のデータリンク集](../世田谷のデータリンク集)
+
+
+## 世田谷Hubについて
+- [Facebookグループ「世田谷Hub」](https://www.facebook.com/groups/setagaya.hub/)
+- [Code for Setagaya](https://www.facebook.com/codeforsetagaya)
